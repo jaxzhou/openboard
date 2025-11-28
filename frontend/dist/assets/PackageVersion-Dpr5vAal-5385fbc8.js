@@ -1,0 +1,1 @@
+import{e,f as a,t,B as s}from"./index-39d23d8b.js";const o="3.7.11",r={"aria-hidden":"true"},u={__name:"PackageVersion",setup(n){return(i,c)=>(e(),a("desc",r,"Composed with Vue Data UI "+t(s(o)),1))}};export{u as default};

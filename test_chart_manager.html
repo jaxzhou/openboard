@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Chart Manager Debug</title>
+</head>
+<body>
+    <h1>Chart Manager Debug</h1>
+    <button onclick="testAPI()">Test Chart API</button>
+    <div id="result"></div>
+    
+    <script>
+        async function testAPI() {
+            const token = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoxNywidXNlcm5hbWUiOiJ0ZXN0dXNlciIsImlzcyI6Im9wZW5ib2FyZC1iYWNrZW5kIiwiZXhwIjoxNzY0MDQ4NjM0LCJpYXQiOjE3NjM5NjIyMzR9.Qq8ajuspXS5Pfbx7S1lI-P2a1uUla4EoIBI4ZL3ytP4';
+            
+            try {
+                const response = await fetch('http://localhost:8080/api/charts?page=1&page_size=10', {
+                    headers: {
+                        'Authorization': `Bearer ${token}`,
+                        'Content-Type': 'application/json'
+                    }
+                });
+                
+                const data = await response.json();
+                console.log('API Response:', data);
+                document.getElementById('result').innerHTML = `
+                    <h2>API Response:</h2>
+                    <pre>${JSON.stringify(data, null, 2)}</pre>
+                    <p>Charts array length: ${data.charts ? data.charts.length : 'undefined'}</p>
+                `;
+            } catch (error) {
+                console.error('API Error:', error);
+                document.getElementById('result').innerHTML = `<p>Error: ${error.message}</p>`;
+            }
+        }
+    </script>
+</body>
+</html>

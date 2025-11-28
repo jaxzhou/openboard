@@ -1,0 +1,46 @@
+2025/11/21 11:33:40 Successfully connected to database
+[GIN-debug] [WARNING] Creating an Engine instance with the Logger and Recovery middleware already attached.
+
+[GIN-debug] [WARNING] Running in "debug" mode. Switch to "release" mode in production.
+ - using env:	export GIN_MODE=release
+ - using code:	gin.SetMode(gin.ReleaseMode)
+
+[GIN-debug] POST   /api/auth/register        --> openboard-backend/controller.Register (4 handlers)
+[GIN-debug] POST   /api/auth/login           --> openboard-backend/controller.Login (4 handlers)
+[GIN-debug] GET    /api/user/profile         --> openboard-backend/controller.GetUserProfile (5 handlers)
+[GIN-debug] GET    /api/datasource/types     --> openboard-backend/controller.(*DataSourceController).GetSupportedTypes-fm (4 handlers)
+[GIN-debug] POST   /api/datasource           --> openboard-backend/controller.(*DataSourceController).CreateDataSource-fm (5 handlers)
+[GIN-debug] GET    /api/datasource           --> openboard-backend/controller.(*DataSourceController).GetDataSources-fm (5 handlers)
+[GIN-debug] POST   /api/datasource/test-connection --> openboard-backend/controller.(*DataSourceController).TestConnection-fm (5 handlers)
+[GIN-debug] GET    /api/datasource/:id       --> openboard-backend/controller.(*DataSourceController).GetDataSource-fm (5 handlers)
+[GIN-debug] PUT    /api/datasource/:id       --> openboard-backend/controller.(*DataSourceController).UpdateDataSource-fm (5 handlers)
+[GIN-debug] DELETE /api/datasource/:id       --> openboard-backend/controller.(*DataSourceController).DeleteDataSource-fm (5 handlers)
+[GIN-debug] POST   /api/metadata/scan        --> openboard-backend/controller.(*MetadataController).ScanMetadata-fm (5 handlers)
+[GIN-debug] GET    /api/metadata             --> openboard-backend/controller.(*MetadataController).GetMetadata-fm (5 handlers)
+[GIN-debug] GET    /api/metadata/:id         --> openboard-backend/controller.(*MetadataController).GetMetadataDetail-fm (5 handlers)
+[GIN-debug] GET    /api/metadata/:id/columns --> openboard-backend/controller.(*MetadataController).GetMetadataColumns-fm (5 handlers)
+[GIN-debug] POST   /api/query                --> openboard-backend/controller.(*QueryController).CreateQuery-fm (5 handlers)
+[GIN-debug] PUT    /api/query/:id            --> openboard-backend/controller.(*QueryController).UpdateQuery-fm (5 handlers)
+[GIN-debug] GET    /api/query                --> openboard-backend/controller.(*QueryController).GetQueryList-fm (5 handlers)
+[GIN-debug] GET    /api/query/:id            --> openboard-backend/controller.(*QueryController).GetQueryDetail-fm (5 handlers)
+[GIN-debug] DELETE /api/query/:id            --> openboard-backend/controller.(*QueryController).DeleteQuery-fm (5 handlers)
+[GIN-debug] POST   /api/query/execute        --> openboard-backend/controller.(*QueryController).ExecuteQuery-fm (5 handlers)
+[GIN-debug] POST   /api/query/validate       --> openboard-backend/controller.(*QueryController).ValidateQuery-fm (5 handlers)
+[GIN-debug] POST   /api/query/build-sql      --> openboard-backend/controller.(*QueryController).BuildSQL-fm (5 handlers)
+[GIN-debug] POST   /api/dashboard            --> openboard-backend/controller.(*DashboardController).CreateDashboard-fm (5 handlers)
+[GIN-debug] GET    /api/dashboard            --> openboard-backend/controller.(*DashboardController).GetDashboardList-fm (5 handlers)
+[GIN-debug] GET    /api/dashboard/:id        --> openboard-backend/controller.(*DashboardController).GetDashboard-fm (5 handlers)
+[GIN-debug] PUT    /api/dashboard/:id        --> openboard-backend/controller.(*DashboardController).UpdateDashboard-fm (5 handlers)
+[GIN-debug] DELETE /api/dashboard/:id        --> openboard-backend/controller.(*DashboardController).DeleteDashboard-fm (5 handlers)
+[GIN-debug] POST   /api/dashboard/:dashboard_id/charts --> openboard-backend/controller.(*DashboardController).CreateChart-fm (5 handlers)
+[GIN-debug] GET    /api/dashboard/charts/:id --> openboard-backend/controller.(*DashboardController).GetChart-fm (5 handlers)
+[GIN-debug] PUT    /api/dashboard/charts/:id --> openboard-backend/controller.(*DashboardController).UpdateChart-fm (5 handlers)
+[GIN-debug] DELETE /api/dashboard/charts/:id --> openboard-backend/controller.(*DashboardController).DeleteChart-fm (5 handlers)
+[GIN-debug] POST   /api/dashboard/charts/:id/execute --> openboard-backend/controller.(*DashboardController).ExecuteChartQuery-fm (5 handlers)
+[GIN-debug] GET    /health                   --> main.main.func1 (4 handlers)
+2025/11/21 11:33:40 Server starting on :8080
+[GIN-debug] [WARNING] You trusted all proxies, this is NOT safe. We recommend you to set a value.
+Please check https://pkg.go.dev/github.com/gin-gonic/gin#readme-don-t-trust-all-proxies for details.
+[GIN-debug] Listening and serving HTTP on :8080
+[GIN] 2025/11/21 - 11:33:53 | 200 |   12.922508ms |       127.0.0.1 | POST     "/api/dashboard"
+[GIN] 2025/11/21 - 11:34:17 | 200 |     892.485µs |       127.0.0.1 | GET      "/api/dashboard/3"

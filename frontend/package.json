@@ -1,0 +1,26 @@
+{
+  "name": "openboard-frontend",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@element-plus/icons-vue": "^2.1.0",
+    "axios": "^1.5.0",
+    "chart.js": "^4.5.1",
+    "element-plus": "^2.3.12",
+    "grid-layout-plus": "^1.1.1",
+    "pinia": "^2.1.6",
+    "vue": "^3.5.25",
+    "vue-data-ui": "^3.7.10",
+    "vue-draggable-plus": "^0.6.0",
+    "vue-router": "^4.2.4"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^4.3.4",
+    "vite": "^4.4.5"
+  }
+}
